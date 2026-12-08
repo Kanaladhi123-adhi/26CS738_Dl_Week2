@@ -49,7 +49,8 @@ The notebook includes the following tasks:
 
 ## 6. AI Coding Assistant Disclosure
 
-AI coding assistance was used to help organise the notebook, draft example Python code, and explain mathematical concepts. The generated code and explanations must be reviewed and validated by the student. The student is responsible for understanding the dataset, calculations, plots, parameter choices, and experimental results and for explaining the work during evaluation.
+
+ChatGPT was used for guidance for understanding the mathematical concepts.
 
 ## 7. How to Run
 
