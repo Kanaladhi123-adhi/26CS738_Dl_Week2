@@ -2,8 +2,8 @@
 
 **Course Code:** 26CS738 – Deep Learning  
 **Laboratory:** Week 2  
-**Student Name:** ____________________  
-**University Roll Number:** ____________________
+**Student Name:** Kanaladhi N 
+**University Roll Number:CB.SC.P2CSE26010
 
 ## 1. Overview
 
